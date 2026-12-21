@@ -8,3 +8,4 @@ Python-проект для отработки практик Git и CI (GitHub A
 pip install -r requirements.txt
 python app.py
 pytest -v
+Проверка работы CI в ветке feature
